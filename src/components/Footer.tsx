@@ -75,8 +75,8 @@ export default function Footer() {
         <div className="col-span-2 lg:col-span-2 space-y-4">
           <Link href="/" className="inline-block py-1">
             <img
-              src="/images/build-logo-white.png"
-              alt="BUILD"
+              src="/images/stylux-logo-white.png"
+              alt="stylux"
               className="h-9 sm:h-10 w-auto object-contain"
             />
           </Link>

@@ -115,11 +115,11 @@ export default function Navbar() {
             <Link
               href="/"
               className="group flex items-center focus:outline-none py-1"
-              aria-label="BUILD Homepage"
+              aria-label="stylux Homepage"
             >
               <img
-                src={isLightText ? "/images/build-logo-white.png" : "/images/build-logo-dark.png"}
-                alt="BUILD"
+                src={isLightText ? "/images/stylux-logo-white.png" : "/images/stylux-logo-dark.png"}
+                alt="stylux"
                 className="h-7 sm:h-9 md:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
               />
             </Link>
@@ -325,12 +325,12 @@ export default function Navbar() {
           }`}
         >
           <div className="p-5 sm:p-6">
-            {/* Header with BUILD Logo and Close Button */}
+            {/* Header with stylux Logo and Close Button */}
             <div className="flex items-center justify-between pb-5 border-b border-[#222222]">
               <div className="flex items-center">
                 <img
-                  src="/images/build-logo-white.png"
-                  alt="BUILD"
+                  src="/images/stylux-logo-white.png"
+                  alt="stylux"
                   className="h-8 w-auto object-contain"
                 />
               </div>
