@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "Terms & Conditions | BUILD CLOTHING",
-  description: "Terms of service and commercial agreement for BUILD CLOTHING.",
+  title: "Terms & Conditions | STYLUX CLOTHING",
+  description: "Terms of service and commercial agreement for STYLUX CLOTHING.",
 };
 
 export default function TermsPage() {
@@ -31,7 +31,7 @@ export default function TermsPage() {
             1. ACCEPTANCE OF TERMS
           </h2>
           <p>
-            By accessing or purchasing from BUILD CLOTHING (&quot;buildclothing.com&quot;), you agree to be bound by these Terms of Service. If you disagree with any part of these terms, please refrain from using our services.
+            By accessing or purchasing from Stylux Clothing (&quot;styluxclothing.com&quot;), you agree to be bound by these Terms of Service. If you disagree with any part of these terms, please refrain from using our services.
           </p>
         </div>
 
@@ -40,7 +40,7 @@ export default function TermsPage() {
             2. INTELLECTUAL PROPERTY & ORIGINAL ARTWORK
           </h2>
           <p>
-            All streetwear apparel designs, typography compositions, cyberpunk illustrations, brand logos, and graphic prints published on this website are original creative works owned exclusively by BUILD CLOTHING or licensed from respective collaborating independent artists. Unauthorized reproduction or commercial resale is strictly prohibited.
+            All streetwear apparel designs, typography compositions, cyberpunk illustrations, brand logos, and graphic prints published on this website are original creative works owned exclusively by Stylux Clothing or licensed from respective collaborating independent artists. Unauthorized reproduction or commercial resale is strictly prohibited.
           </p>
         </div>
 

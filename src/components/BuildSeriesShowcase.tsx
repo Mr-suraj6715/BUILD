@@ -265,11 +265,13 @@ export default function BuildSeriesShowcase() {
           </div>
         </div>
 
-        {/* 6 Craftsmanship Pillars directly from official campaign banner */}
+        {/* 6 Craftsmanship Pillars with Real Feature Photography */}
         <div className="pt-6 border-t border-[#262626]">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             <div className="bg-[#181818] border border-[#2E2E2E] p-4 text-center flex flex-col items-center justify-center group hover:border-[#D8FF36] transition-colors">
-              <span className="text-2xl mb-1.5">🌱</span>
+              <div className="w-12 h-12 mb-2.5 overflow-hidden border border-[#333333] bg-[#101010]">
+                <img src="/images/stitch/fabric-texture.jpg" alt="100% Combed Cotton" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+              </div>
               <span className="font-display text-base uppercase text-white font-bold">
                 100% COTTON
               </span>
@@ -279,7 +281,9 @@ export default function BuildSeriesShowcase() {
             </div>
 
             <div className="bg-[#181818] border border-[#2E2E2E] p-4 text-center flex flex-col items-center justify-center group hover:border-[#D8FF36] transition-colors">
-              <span className="text-2xl mb-1.5">⚖️</span>
+              <div className="w-12 h-12 mb-2.5 overflow-hidden border border-[#333333] bg-[#101010]">
+                <img src="/images/products/build-detail-burgundy-chest.jpg" alt="240 GSM Heavy Fabric" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+              </div>
               <span className="font-display text-base uppercase text-white font-bold">
                 240 GSM
               </span>
@@ -289,7 +293,9 @@ export default function BuildSeriesShowcase() {
             </div>
 
             <div className="bg-[#181818] border border-[#2E2E2E] p-4 text-center flex flex-col items-center justify-center group hover:border-[#D8FF36] transition-colors">
-              <span className="text-2xl mb-1.5">👕</span>
+              <div className="w-12 h-12 mb-2.5 overflow-hidden border border-[#333333] bg-[#101010]">
+                <img src="/images/products/build-model-navy-front.jpg" alt="Oversized Fit" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+              </div>
               <span className="font-display text-base uppercase text-white font-bold">
                 OVERSIZED FIT
               </span>
@@ -299,7 +305,9 @@ export default function BuildSeriesShowcase() {
             </div>
 
             <div className="bg-[#181818] border border-[#2E2E2E] p-4 text-center flex flex-col items-center justify-center group hover:border-[#D8FF36] transition-colors">
-              <span className="text-2xl mb-1.5">💨</span>
+              <div className="w-12 h-12 mb-2.5 overflow-hidden border border-[#333333] bg-[#101010]">
+                <img src="/images/products/build-detail-sand-neck.jpg" alt="Breathable Fabric" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+              </div>
               <span className="font-display text-base uppercase text-white font-bold">
                 BREATHABLE
               </span>
@@ -309,7 +317,9 @@ export default function BuildSeriesShowcase() {
             </div>
 
             <div className="bg-[#181818] border border-[#2E2E2E] p-4 text-center flex flex-col items-center justify-center group hover:border-[#D8FF36] transition-colors">
-              <span className="text-2xl mb-1.5">🎨</span>
+              <div className="w-12 h-12 mb-2.5 overflow-hidden border border-[#333333] bg-[#101010]">
+                <img src="/images/products/build-detail-navy-chest.jpg" alt="Silkscreen Print" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+              </div>
               <span className="font-display text-base uppercase text-white font-bold">
                 SILKSCREEN
               </span>
@@ -319,7 +329,9 @@ export default function BuildSeriesShowcase() {
             </div>
 
             <div className="bg-[#181818] border border-[#2E2E2E] p-4 text-center flex flex-col items-center justify-center group hover:border-[#D8FF36] transition-colors">
-              <span className="text-2xl mb-1.5">🪡</span>
+              <div className="w-12 h-12 mb-2.5 overflow-hidden border border-[#333333] bg-[#101010]">
+                <img src="/images/products/build-detail-burgundy-neck.jpg" alt="Reinforced Twin Stitch" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+              </div>
               <span className="font-display text-base uppercase text-white font-bold">
                 REINFORCED
               </span>

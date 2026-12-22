@@ -3,8 +3,8 @@ import Link from "next/link";
 import { Truck, Clock, ShieldCheck, ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "Shipping & Delivery Policy | BUILD CLOTHING",
-  description: "Express shipping timelines, courier partners, and free shipping terms for BUILD CLOTHING.",
+  title: "Shipping & Delivery Policy | STYLUX CLOTHING",
+  description: "Express shipping timelines, courier partners, and free shipping terms for STYLUX CLOTHING.",
 };
 
 export default function ShippingPolicyPage() {

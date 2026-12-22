@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArrowLeft, AlertCircle, ShieldAlert, CheckCircle2 } from "lucide-react";
 
 export const metadata = {
-  title: "No Return & Exchange Policy | BUILD CLOTHING",
-  description: "BUILD CLOTHING strict No Return, No Exchange, and Final Sale policy.",
+  title: "No Return & Exchange Policy | STYLUX CLOTHING",
+  description: "STYLUX CLOTHING strict No Return, No Exchange, and Final Sale policy.",
 };
 
 export default function ReturnPolicyPage() {
@@ -32,7 +32,7 @@ export default function ReturnPolicyPage() {
             <span>ALL SALES ARE FINAL</span>
           </div>
           <p className="text-xs text-[#CCCCCC]">
-            BUILD CLOTHING does not offer returns, exchanges, or refunds on any garments, hoodies, t-shirts, or bespoke custom printed merchandise. Please review your order and size measurements carefully before completing your purchase.
+            Stylux Clothing does not offer returns, exchanges, or refunds on any garments, hoodies, t-shirts, or bespoke custom printed merchandise. Please review your order and size measurements carefully before completing your purchase.
           </p>
         </div>
 

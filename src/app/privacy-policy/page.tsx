@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 
 export const metadata = {
-  title: "Privacy Policy | BUILD CLOTHING",
-  description: "Privacy policy, data security, and encryption standards for BUILD CLOTHING.",
+  title: "Privacy Policy | STYLUX CLOTHING",
+  description: "Privacy policy, data security, and encryption standards for STYLUX CLOTHING.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
             1. INFORMATION WE COLLECT
           </h2>
           <p>
-            When you purchase garments from BUILD CLOTHING, we collect customer identification data including your name, email address, contact phone number, and delivery address. This data is strictly used for order processing, logistics dispatch via our verified courier network, and transactional status notifications.
+            When you purchase garments from Stylux Clothing, we collect customer identification data including your name, email address, contact phone number, and delivery address. This data is strictly used for order processing, logistics dispatch via our verified courier network, and transactional status notifications.
           </p>
         </div>
 

@@ -219,7 +219,7 @@ export default function AdminDashboardPage() {
 
   // Settings state
   const [settings, setSettings] = useState({
-    storeName: "BUILD CLOTHING CO.",
+    storeName: "STYLUX CLOTHING CO.",
     currency: "INR (₹)",
     contactEmail: "buildclothing2026@gmail.com",
     contactPhone: "+91 98765 43210",

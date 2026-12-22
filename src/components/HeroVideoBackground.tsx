@@ -137,9 +137,6 @@ export default function HeroVideoBackground() {
 
           {/* Streetwear Specifications */}
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pt-1 text-[11px] sm:text-xs font-mono text-[#D4D0C8]">
-            <span className="bg-black/60 backdrop-blur-md px-2.5 py-1 border border-white/15 text-[#D8FF36] font-bold">
-              240 GSM HEAVY COMBED COTTON
-            </span>
             <span className="bg-black/60 backdrop-blur-md px-2.5 py-1 border border-white/10 hidden sm:inline-block">
               OVERSIZED BOXY FIT
             </span>

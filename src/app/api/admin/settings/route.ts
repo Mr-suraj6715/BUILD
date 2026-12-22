@@ -5,12 +5,12 @@ export const dynamic = "force-dynamic";
 
 // In-memory or persisted store settings with sensible defaults
 let storeSettings = {
-  storeName: "BUILD CLOTHING CO.",
+  storeName: "STYLUX CLOTHING CO.",
   tagline: "BUILT DIFFERENT • WEAR YOUR IDENTITY",
   currency: "INR (₹)",
   contactEmail: "buildclothing2026@gmail.com",
   contactPhone: "+91 98765 43210",
-  studioAddress: "104, Fashion Avenue, Bandra West, Mumbai, Maharashtra 400050",
+  studioAddress: "A-2, Saidham Appt., Parasnath Nagari, Umroli East, Palghar 401501",
   instagramUrl: "https://www.instagram.com/build_clothing?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==",
   twitterUrl: "https://twitter.com/buildclothing",
   freeShippingThreshold: 1499,

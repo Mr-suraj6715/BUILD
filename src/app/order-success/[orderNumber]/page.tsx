@@ -154,11 +154,11 @@ export default function OrderSuccessPage() {
         <div className="flex flex-col sm:flex-row justify-between items-start pb-6 border-b-2 border-[#151515]">
           <div>
             <span className="font-display text-3xl font-black uppercase text-[#151515]">
-              BUILD CLOTHING CO.
+              STYLUX CLOTHING CO.
             </span>
             <p className="text-[11px] font-mono text-[#777777] mt-1">
               Premium Streetwear & Graphic Apparel<br />
-              Flagship Studio, Bandra West, Mumbai, 400050<br />
+              A-2, Saidham Appt., Parasnath Nagari, Umroli East, Palghar 401501<br />
               GSTIN: 27AABCB1234F1Z8
             </p>
           </div>

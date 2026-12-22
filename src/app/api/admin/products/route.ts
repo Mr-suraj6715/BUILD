@@ -72,7 +72,7 @@ export async function POST(request: Request) {
       const wordRegex = new RegExp(`\\b${badWord}s?\\b`, "i");
       if (wordRegex.test(textToCheck)) {
         return NextResponse.json(
-          { error: `BUILD CLOTHING is strictly an exclusive T-shirt brand. Non-T-shirt products (${badWord}) are strictly prohibited.` },
+          { error: `Stylux Clothing is strictly an exclusive upper-wear brand. Non-clothing products (${badWord}) are strictly prohibited.` },
           { status: 400 }
         );
       }
@@ -211,7 +211,7 @@ export async function PUT(request: Request) {
         const wordRegex = new RegExp(`\\b${badWord}s?\\b`, "i");
         if (wordRegex.test(textToCheck)) {
           return NextResponse.json(
-            { error: `BUILD CLOTHING is strictly an exclusive T-shirt brand. Non-T-shirt products (${badWord}) are strictly prohibited.` },
+            { error: `Stylux Clothing is strictly an exclusive upper-wear brand. Non-clothing products (${badWord}) are strictly prohibited.` },
             { status: 400 }
           );
         }

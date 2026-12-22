@@ -57,8 +57,8 @@ export default function ContactPage() {
             <div className="flex items-start gap-3">
               <MapPin className="w-4 h-4 text-[#D8FF36] mt-0.5 flex-shrink-0" />
               <div>
-                <strong className="block text-white">BUILD CLOTHING STUDIO</strong>
-                <span className="text-[#888888]">104, Fashion Avenue, Bandra West, Mumbai, MH 400050</span>
+                <strong className="block text-white">STYLUX CLOTHING STUDIO</strong>
+                <span className="text-[#888888]">A-2, Saidham Appt., Parasnath Nagari, Umroli East, Palghar 401501</span>
               </div>
             </div>
 
@@ -182,7 +182,7 @@ export default function ContactPage() {
                 MESSAGE RECEIVED
               </h3>
               <p className="text-xs font-mono text-[#555555]">
-                Thank you, {formData.name}. Ticket has been created. Our Bandra team will reply to <strong>{formData.email}</strong> within 24 hours.
+                Thank you, {formData.name}. Ticket has been created. Our Palghar team will reply to <strong>{formData.email}</strong> within 24 hours.
               </p>
               <button
                 onClick={() => setSubmitted(false)}

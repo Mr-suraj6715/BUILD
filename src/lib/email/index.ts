@@ -15,7 +15,7 @@ export async function sendEmail(payload: EmailPayload): Promise<{ success: boole
 
   if (apiKey && apiKey.startsWith("re_")) {
     try {
-      const fromEmail = process.env.RESEND_FROM_EMAIL || "BUILD CLOTHING <onboarding@resend.dev>";
+      const fromEmail = process.env.RESEND_FROM_EMAIL || "STYLUX CLOTHING <onboarding@resend.dev>";
       const response = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: {
@@ -55,7 +55,7 @@ export async function sendWelcomeEmail(to: string, name: string) {
   const html = `
     <div style="font-family: Arial, sans-serif; background: #F5F3EE; color: #151515; padding: 40px;">
       <div style="max-width: 600px; margin: 0 auto; background: #FFFFFF; border: 2px solid #101010; padding: 30px;">
-        <h1 style="font-size: 28px; text-transform: uppercase; margin: 0 0 10px;">WELCOME TO BUILD.</h1>
+        <h1 style="font-size: 28px; text-transform: uppercase; margin: 0 0 10px;">WELCOME TO STYLUX.</h1>
         <p style="color: #777; font-size: 14px;">WEAR YOUR IDENTITY. NO ORDINARY FITS.</p>
         <p>Hi ${name}, welcome to the underground streetwear archive. You now have priority access to limited numbered drops.</p>
         <p style="background: #E8E5DE; padding: 15px; font-family: monospace; font-weight: bold;">
@@ -64,7 +64,7 @@ export async function sendWelcomeEmail(to: string, name: string) {
       </div>
     </div>
   `;
-  return sendEmail({ to, subject: "Welcome to BUILD CLOTHING — Drop 008 Access", html });
+  return sendEmail({ to, subject: "Welcome to STYLUX CLOTHING — Drop 008 Access", html });
 }
 
 // 2. Order Confirmation Email
@@ -84,7 +84,7 @@ export async function sendOrderConfirmationEmail(to: string, orderNumber: string
     <div style="font-family: Arial, sans-serif; background: #F5F3EE; color: #151515; padding: 40px;">
       <div style="max-width: 600px; margin: 0 auto; background: #FFFFFF; border: 2px solid #101010; padding: 30px;">
         <h1 style="font-size: 24px; text-transform: uppercase;">ORDER CONFIRMED — ${orderNumber}</h1>
-        <p>Thank you for copping from BUILD CLOTHING. Your heavyweight garments are being prepared for dispatch.</p>
+        <p>Thank you for copping from Stylux Clothing. Your heavyweight garments are being prepared for dispatch.</p>
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 13px;">
           <thead>
             <tr style="background: #101010; color: #D8FF36;">
@@ -99,7 +99,7 @@ export async function sendOrderConfirmationEmail(to: string, orderNumber: string
       </div>
     </div>
   `;
-  return sendEmail({ to, subject: `Order Confirmed: ${orderNumber} — BUILD CLOTHING`, html });
+  return sendEmail({ to, subject: `Order Confirmed: ${orderNumber} — STYLUX CLOTHING`, html });
 }
 
 // 3. Shipping / Dispatch Update Email

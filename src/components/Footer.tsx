@@ -81,12 +81,12 @@ export default function Footer() {
             />
           </Link>
           <p className="text-xs text-[#777777] max-w-sm leading-relaxed">
-            BUILD CLOTHING is a premium independent streetwear label engineered for Gen Z and modern pop-culture communities. 240+ GSM heavyweight combed cotton, custom boxy silhouettes, and uncompromising original design.
+            Stylux Clothing is a premium independent streetwear label engineered for Gen Z and modern pop-culture communities. 240+ GSM heavyweight combed cotton, custom boxy silhouettes, and uncompromising original design.
           </p>
           <div className="pt-2 text-xs font-mono text-[#555555] space-y-1">
             <div className="flex items-center gap-2">
-              <MapPin className="w-3.5 h-3.5 text-[#D8FF36]" />
-              <span>Flagship: Bandra West, Mumbai, Maharashtra 400050</span>
+              <MapPin className="w-3.5 h-3.5 text-[#D8FF36] shrink-0" />
+              <span>A-2, Saidham Appt., Parasnath Nagari, Umroli East, Palghar 401501</span>
             </div>
             <div className="flex items-center gap-2">
               <Mail className="w-3.5 h-3.5 text-[#D8FF36]" />
@@ -208,7 +208,7 @@ export default function Footer() {
       {/* Bottom Legal Bar */}
       <div className="border-t border-[#262626] py-6 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-[#777777] gap-4">
-          <p>© {new Date().getFullYear()} BUILD CLOTHING CO. ALL RIGHTS RESERVED. CRAFTED FOR THE CULTURE.</p>
+          <p>© {new Date().getFullYear()} STYLUX CLOTHING CO. ALL RIGHTS RESERVED. CRAFTED FOR THE CULTURE.</p>
           <div className="flex items-center space-x-6">
             <span className="text-[11px] font-mono text-[#555555]">PAYMENTS SECURED BY RAZORPAY / COD</span>
             <div className="flex space-x-4 text-[#AAAAAA]">

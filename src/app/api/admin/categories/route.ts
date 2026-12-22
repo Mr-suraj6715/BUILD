@@ -44,7 +44,7 @@ export async function POST(request: Request) {
     for (const p of prohibitedCategories) {
       if (name.toLowerCase().includes(p)) {
         return NextResponse.json(
-          { error: `BUILD CLOTHING is strictly an exclusive T-shirt brand. Categories or capsules for '${p}' are prohibited.` },
+          { error: `Stylux Clothing is strictly an exclusive upper-wear brand. Categories or capsules for '${p}' are prohibited.` },
           { status: 400 }
         );
       }

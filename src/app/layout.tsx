@@ -8,7 +8,7 @@ import CartDrawer from "@/components/CartDrawer";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "BUILD  | Premium Gen Z Streetwear & Graphic Apparel",
+  title: "STYLUX CLOTHING | Premium Gen Z Streetwear & Graphic Apparel",
   description:
     "Premium independent streetwear label. Engineered boxy silhouettes, 240+ GSM heavyweight cotton, original anime & cyberpunk graphic drops. Built Different.",
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "anime streetwear tees",
     "boxy fit t-shirts",
     "custom printed t-shirts",
-    "build clothing",
+    "stylux clothing",
   ],
 };
 

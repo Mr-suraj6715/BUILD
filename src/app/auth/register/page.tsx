@@ -37,10 +37,10 @@ export default function RegisterPage() {
       <div className="bg-[#E8E5DE] border border-[#D4D0C8] p-5 sm:p-8 shadow-xl">
         <div className="text-center mb-8">
           <span className="font-display text-4xl uppercase font-black tracking-wider text-[#151515]">
-            BUILD<span className="text-[#101010]">.</span>
+            STYLUX<span className="text-[#101010]">.</span>
           </span>
           <h2 className="font-display text-2xl uppercase font-bold text-[#151515] mt-2">
-            JOIN BUILD CLOTHING
+            JOIN STYLUX CLOTHING
           </h2>
           <p className="text-xs text-[#777777] mt-1">
             Create an account to track orders and gain early drop access.

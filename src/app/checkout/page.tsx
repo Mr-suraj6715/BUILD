@@ -748,7 +748,7 @@ export default function CheckoutPage() {
             </button>
 
             <div className="pt-2 text-[11px] font-mono text-[#777777] text-center">
-              By placing your order, you agree to BUILD CLOTHING Terms of Service and Privacy Policy.
+              By placing your order, you agree to Stylux Clothing Terms of Service and Privacy Policy.
             </div>
           </div>
         </div>
