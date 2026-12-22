@@ -1017,7 +1017,7 @@ export default function AdminDashboardPage() {
             {!sidebarCollapsed && (
               <Link href="/" className="flex items-center gap-1.5">
                 <span className="font-display text-2xl font-black uppercase text-[#F5F3EE]">
-                  BUILD<span className="text-[#D8FF36]">.</span>
+                  STYLUX<span className="text-[#D8FF36]">.</span>
                 </span>
                 <span className="text-[10px] font-mono uppercase bg-[#222222] text-[#D8FF36] px-1.5 py-0.5 font-bold">
                   HQ
@@ -1080,7 +1080,7 @@ export default function AdminDashboardPage() {
                   onClick={() => setMobileSidebarOpen(false)}
                 >
                   <span className="font-display text-2xl font-black uppercase text-[#F5F3EE]">
-                    BUILD<span className="text-[#D8FF36]">.</span>
+                    STYLUX<span className="text-[#D8FF36]">.</span>
                   </span>
                   <span className="text-[10px] font-mono uppercase bg-[#222222] text-[#D8FF36] px-1.5 py-0.5 font-bold">
                     HQ

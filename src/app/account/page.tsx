@@ -128,7 +128,7 @@ export default function AccountPage() {
                 NO ORDERS PLACED YET
               </h3>
               <p className="text-xs text-[#777777] mb-6">
-                When you purchase from BUILD drops, your shipment records will be tracked here.
+                When you purchase from Stylux Clothing drops, your shipment records will be tracked here.
               </p>
               <Link
                 href="/shop"

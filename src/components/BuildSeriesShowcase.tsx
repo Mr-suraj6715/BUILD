@@ -233,7 +233,7 @@ export default function BuildSeriesShowcase() {
               {/* Title & Price */}
               <div className="mt-5 text-center sm:text-left">
                 <span className="text-[11px] font-mono text-[#AAAAAA] uppercase tracking-wider block">
-                  BUILD® THE CORE SERIES
+                  STYLUX CLOTHING® THE CORE SERIES
                 </span>
                 <h3 className="font-display text-2xl sm:text-3xl uppercase font-bold text-white mt-0.5">
                   BUILDING A BETTER TOMORROW

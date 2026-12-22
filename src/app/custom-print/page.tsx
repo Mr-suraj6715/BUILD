@@ -210,7 +210,7 @@ const TEXT_FONTS = [
 const TEXT_COLORS = [
   { name: "White", hex: "#FFFFFF" },
   { name: "Black", hex: "#111111" },
-  { name: "BUILD Neon", hex: "#D8FF36" },
+  { name: "STYLUX Neon", hex: "#D8FF36" },
   { name: "Crimson Red", hex: "#EF4444" },
   { name: "Cyber Gold", hex: "#F59E0B" },
   { name: "Stealth Grey", hex: "#9CA3AF" },
@@ -591,7 +591,7 @@ export default function CustomPrintStudioPage() {
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#D8FF36] animate-pulse" />
               <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#D8FF36]">
-                BUILD LAB v5.0 // BESPOKE ENGINE
+                STYLUX LAB v5.0 // BESPOKE ENGINE
               </span>
             </div>
           </div>
@@ -605,7 +605,7 @@ export default function CustomPrintStudioPage() {
                 title="Load approved BUILD summit front logo & architectural globe back graphic"
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>TRY BUILD DESIGN</span>
+                <span>TRY STYLUX DESIGN</span>
               </button>
               <button
                 onClick={handleStartFromBlank}
@@ -1006,7 +1006,7 @@ export default function CustomPrintStudioPage() {
                         onClick={handleStartWithBuildDesign}
                         className="py-2 px-2 bg-[#D8FF36] text-black font-mono text-[10px] font-bold uppercase flex items-center justify-center gap-1"
                       >
-                        <Sparkles className="w-3 h-3" /> TRY BUILD DESIGN
+                        <Sparkles className="w-3 h-3" /> TRY STYLUX DESIGN
                       </button>
                       <button
                         onClick={handleStartFromBlank}
@@ -1687,7 +1687,7 @@ export default function CustomPrintStudioPage() {
                         className="py-2 px-2 bg-[#D8FF36] hover:bg-[#cbf720] text-black font-mono text-[11px] font-bold uppercase transition-all flex items-center justify-center gap-1.5 shadow-sm"
                       >
                         <Sparkles className="w-3.5 h-3.5" />
-                        TRY BUILD DESIGN
+                        TRY STYLUX DESIGN
                       </button>
                       <button
                         onClick={handleStartFromBlank}

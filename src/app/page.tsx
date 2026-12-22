@@ -278,7 +278,7 @@ export default async function HomePage() {
           <div className="lg:col-span-6 space-y-5 sm:space-y-6">
             <div className="inline-flex items-center gap-2 font-mono text-[11px] sm:text-xs text-[#D8FF36] uppercase tracking-widest">
               <span className="w-2 h-2 bg-[#D8FF36]" />
-              BUILD STUDIO PROTOCOL // STUDIO ENGINE
+              STYLUX STUDIO PROTOCOL // STUDIO ENGINE
             </div>
 
             <h2 className="font-display text-4xl xs:text-5xl sm:text-7xl tracking-tight uppercase leading-none text-white">
@@ -345,7 +345,7 @@ export default async function HomePage() {
             <div className="aspect-[4/5] bg-[#E8E5DE] overflow-hidden shadow-xl border border-[#D4D0C8]">
               <img
                 src="/images/stitch/brand-studio.jpg"
-                alt="BUILD Textile Cutting and Garment Lab"
+                alt="Stylux Clothing Textile Cutting and Garment Lab"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -370,7 +370,7 @@ export default async function HomePage() {
             <div className="space-y-4 font-sans text-base text-[#555555] leading-relaxed">
               <p>
                 More than clothing. A canvas for your identity. Founded on the conviction that
-                streetwear should never be dictated by ivory-tower fashion houses, BUILD merges
+                streetwear should never be dictated by ivory-tower fashion houses, Stylux Clothing merges
                 brutalist industrial engineering with democratized apparel manufacturing.
               </p>
               <p>

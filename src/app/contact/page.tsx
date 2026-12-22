@@ -38,7 +38,7 @@ export default function ContactPage() {
         COMMUNITY & SUPPORT
       </span>
       <h1 className="font-display text-4xl sm:text-6xl uppercase font-black tracking-tight text-[#151515] mt-1 mb-8">
-        CONTACT BUILD HQ
+        CONTACT STYLUX HQ
       </h1>
 
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
