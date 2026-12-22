@@ -114,14 +114,17 @@ export default function Navbar() {
           <div className="flex-1 flex items-center justify-start min-w-0">
             <Link
               href="/"
-              className="group flex items-center focus:outline-none py-1"
-              aria-label="stylux Homepage"
+              className="group flex items-center gap-2 focus:outline-none py-1"
+              aria-label="Stylux Homepage"
             >
-              <img
-                src={isLightText ? "/images/stylux-logo-white.png" : "/images/stylux-logo-dark.png"}
-                alt="stylux"
-                className="h-7 sm:h-9 md:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
-              />
+              <span
+                className={`text-xl sm:text-2xl md:text-[26px] font-extrabold uppercase tracking-[0.22em] transition-transform duration-200 group-hover:scale-105 select-none ${
+                  isLightText ? "text-white" : "text-[#151515]"
+                }`}
+                style={{ fontFamily: "'Syne', sans-serif" }}
+              >
+                STYLUX<span className="text-[#D8FF36] tracking-normal">.</span>
+              </span>
             </Link>
           </div>
 
@@ -325,14 +328,15 @@ export default function Navbar() {
           }`}
         >
           <div className="p-5 sm:p-6">
-            {/* Header with stylux Logo and Close Button */}
+            {/* Header with Stylux Logo and Close Button */}
             <div className="flex items-center justify-between pb-5 border-b border-[#222222]">
               <div className="flex items-center">
-                <img
-                  src="/images/stylux-logo-white.png"
-                  alt="stylux"
-                  className="h-8 w-auto object-contain"
-                />
+                <span
+                  className="text-xl font-extrabold uppercase tracking-[0.22em] text-white select-none"
+                  style={{ fontFamily: "'Syne', sans-serif" }}
+                >
+                  STYLUX<span className="text-[#D8FF36] tracking-normal">.</span>
+                </span>
               </div>
               <button
                 onClick={() => setMobileMenuOpen(false)}

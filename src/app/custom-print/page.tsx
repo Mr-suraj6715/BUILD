@@ -7,7 +7,6 @@ import {
   Upload,
   Check,
   ShoppingBag,
-  Sparkles,
   Layers,
   Sliders,
   ArrowLeft,
@@ -604,7 +603,7 @@ export default function CustomPrintStudioPage() {
                 className="flex items-center gap-1.5 px-3 py-1.5 bg-[#D8FF36] hover:bg-[#cbf720] text-black font-mono text-[11px] font-bold uppercase transition-all shadow-sm rounded-none"
                 title="Load approved BUILD summit front logo & architectural globe back graphic"
               >
-                <Sparkles className="w-3.5 h-3.5" />
+                <Zap className="w-3.5 h-3.5" />
                 <span>TRY STYLUX DESIGN</span>
               </button>
               <button
@@ -1006,7 +1005,7 @@ export default function CustomPrintStudioPage() {
                         onClick={handleStartWithBuildDesign}
                         className="py-2 px-2 bg-[#D8FF36] text-black font-mono text-[10px] font-bold uppercase flex items-center justify-center gap-1"
                       >
-                        <Sparkles className="w-3 h-3" /> TRY STYLUX DESIGN
+                        <Zap className="w-3 h-3" /> TRY STYLUX DESIGN
                       </button>
                       <button
                         onClick={handleStartFromBlank}
@@ -1686,7 +1685,7 @@ export default function CustomPrintStudioPage() {
                         onClick={handleStartWithBuildDesign}
                         className="py-2 px-2 bg-[#D8FF36] hover:bg-[#cbf720] text-black font-mono text-[11px] font-bold uppercase transition-all flex items-center justify-center gap-1.5 shadow-sm"
                       >
-                        <Sparkles className="w-3.5 h-3.5" />
+                        <Zap className="w-3.5 h-3.5" />
                         TRY STYLUX DESIGN
                       </button>
                       <button

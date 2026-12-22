@@ -15,7 +15,7 @@ import {
   ChevronRight,
   Flame,
   Clock,
-  Sparkles,
+  Zap,
 } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { formatPrice } from "@/lib/utils";
@@ -720,7 +720,7 @@ export default function ProductDetailPage() {
           <div className="flex items-center justify-between mb-8">
             <div>
               <span className="text-xs font-mono font-bold tracking-mega text-[#777777] uppercase flex items-center gap-1.5">
-                <Sparkles className="w-4 h-4 text-[#101010]" />
+                <Zap className="w-4 h-4 text-[#101010]" />
                 RECOMMENDED T-SHIRTS
               </span>
               <h2 className="font-display text-3xl sm:text-4xl uppercase font-black tracking-tight text-[#151515] mt-1">

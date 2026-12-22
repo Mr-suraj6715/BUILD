@@ -74,11 +74,12 @@ export default function Footer() {
         {/* Brand identity column */}
         <div className="col-span-2 lg:col-span-2 space-y-4">
           <Link href="/" className="inline-block py-1">
-            <img
-              src="/images/stylux-logo-white.png"
-              alt="stylux"
-              className="h-9 sm:h-10 w-auto object-contain"
-            />
+            <span
+              className="text-2xl sm:text-3xl font-extrabold uppercase tracking-[0.22em] text-white select-none"
+              style={{ fontFamily: "'Syne', sans-serif" }}
+            >
+              STYLUX<span className="text-[#D8FF36] tracking-normal">.</span>
+            </span>
           </Link>
           <p className="text-xs text-[#777777] max-w-sm leading-relaxed">
             Stylux Clothing is a premium independent streetwear label engineered for Gen Z and modern pop-culture communities. 240+ GSM heavyweight combed cotton, custom boxy silhouettes, and uncompromising original design.

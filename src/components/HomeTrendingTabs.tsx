@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight, Flame } from "lucide-react";
 
 interface ProductItem {
   id: string;
@@ -75,7 +75,7 @@ export default function HomeTrendingTabs({ products }: { products: ProductItem[]
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 pb-4 border-b border-[#D4D0C8] gap-4">
         <div>
           <span className="font-mono text-xs font-bold tracking-[0.2em] text-[#777777] uppercase flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-[#151515]" />
+            <Flame className="w-3.5 h-3.5 text-[#151515]" />
             CURATED STREETWEAR DROP // 2025
           </span>
           <h2 className="font-display text-4xl sm:text-5xl uppercase font-black tracking-tight text-[#151515] mt-1">

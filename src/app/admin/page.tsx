@@ -4,7 +4,6 @@ import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
-  Sparkles,
   LayoutDashboard,
   Package,
   Layers,
@@ -984,7 +983,7 @@ export default function AdminDashboardPage() {
     { id: "coupons", label: "Coupons", icon: Tag },
     { id: "reviews", label: "Reviews", icon: MessageSquare },
     { id: "cms", label: "CMS / Builder", icon: Radio },
-    { id: "studio", label: "Custom Studio", icon: Sparkles },
+    { id: "studio", label: "Custom Studio", icon: Layers },
     { id: "showcase", label: "Home Showcase", icon: Eye },
     { id: "marketing", label: "Marketing", icon: Flame },
     { id: "analytics", label: "Analytics", icon: BarChart3 },
@@ -2110,7 +2109,7 @@ export default function AdminDashboardPage() {
               {/* Garment Base Prices */}
               <div className="space-y-4">
                 <h3 className="font-display text-xl uppercase font-bold text-[#151515] flex items-center gap-2">
-                  <Sparkles className="w-5 h-5 text-[#2E7D32]" />
+                  <Layers className="w-5 h-5 text-[#2E7D32]" />
                   Garment Base Pricing & Specifications ({studioGarments.length} Models)
                 </h3>
 
